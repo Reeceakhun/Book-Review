@@ -1,4 +1,4 @@
-# Book Review Microservice ÎíñvSecOps Demo
+# Book Review Microservice DevOps Demo
 ## Project Overview
 
 This project is a Book Review Microservice built with Spring Boot and deployed through a full DevSecOps pipeline. The goal is to showcase how modern teams build, test, secure, and deliver applications using cloud-native practices.
